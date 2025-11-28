@@ -16,6 +16,8 @@ public class UnitOfWork : IUnitOfWork, IDisposable
     private IDbContextTransaction? _efTransaction;
     private readonly ExamProgramDbContext _context;
     private LessonRepository? _lessonRepository;
+    private StudentRepository? _studentRepository;
+    private ExamRepository? _examRepository;
 
     public UnitOfWork(ExamProgramConfigs configs, ExamProgramDbContext context)
     {
@@ -32,6 +34,12 @@ public class UnitOfWork : IUnitOfWork, IDisposable
 
     public ILessonRepository LessonRepository =>
         _lessonRepository ??= new LessonRepository(_lazyConnection, _context, _transaction);
+
+    public IStudentRepository StudentRepository =>
+        _studentRepository ??= new StudentRepository(_lazyConnection, _context, _transaction);
+
+    public IExamRepository ExamRepository =>
+        _examRepository ??= new ExamRepository(_lazyConnection, _context, _transaction);
 
 
     public int Commit() => _context.SaveChanges();

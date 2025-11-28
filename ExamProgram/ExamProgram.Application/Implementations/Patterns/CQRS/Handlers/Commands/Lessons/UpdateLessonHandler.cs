@@ -2,6 +2,7 @@ using System.Net;
 using ExamProgram.Application.Implementations.Patterns.CQRS.Requests.Commands.Lessons;
 using ExamProgram.Application.Implementations.Patterns.CQRS.Responses;
 using ExamProgram.Application.Utilities.BaseLogics.Rules;
+using ExamProgram.Application.Utilities.Rules;
 using ExamProgram.Domain.Models.Bases;
 using ExamProgram.Domain.Models.Constants.Databases;
 using ExamProgram.Repository.Abstractions;
@@ -48,7 +49,7 @@ public class UpdateLessonHandler(
 
             return new Response<BaseResponse>()
             {
-                StatusCode = (int)HttpStatusCode.Created,
+                StatusCode = (int)HttpStatusCode.OK,
                 Data = new BaseResponse()
                 {
                     IsSuccess = true,

@@ -16,9 +16,4 @@
         <PackageReference Include="MediatR" Version="12.3.0" />
     </ItemGroup>
 
-    <ItemGroup>
-      <Folder Include="Implementations\Patterns\CQRS\Responses\Commands\" />
-      <Folder Include="Utilities\Rules\" />
-    </ItemGroup>
-
 </Project>

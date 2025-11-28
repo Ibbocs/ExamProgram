@@ -1,3 +1,4 @@
+using ExamProgram.Domain.Models.Constants.Databases;
 using ExamProgram.Domain.Models.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
@@ -22,6 +23,7 @@ public class StudentEntityTypeConfiguration : IEntityTypeConfiguration<Student>
             .IsRequired();
 
         builder.HasIndex(x => x.StudentNumber)
+            .HasDatabaseName(UniqueKeyNames.StudentNumber)
             .IsUnique();
 
         builder.Property(x => x.FirstName)

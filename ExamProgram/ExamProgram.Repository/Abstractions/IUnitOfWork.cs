@@ -11,4 +11,6 @@ public interface IUnitOfWork
     void CommitTransaction(bool isDapper = false);
 
     public ILessonRepository LessonRepository { get; }
+    public IStudentRepository StudentRepository { get; }
+    public IExamRepository ExamRepository { get; }
 }

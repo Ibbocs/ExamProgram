@@ -10,3 +10,16 @@
 /Users/ibbocs/Desktop/WhyNotLearnNetMAUI/WhyNotLearnNetMAUI/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/refint/ExamProgram.Domain.dll
 /Users/ibbocs/Desktop/WhyNotLearnNetMAUI/WhyNotLearnNetMAUI/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.pdb
 /Users/ibbocs/Desktop/WhyNotLearnNetMAUI/WhyNotLearnNetMAUI/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ref/ExamProgram.Domain.dll
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/bin/Debug/net8.0/ExamProgram.Domain.deps.json
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/bin/Debug/net8.0/ExamProgram.Domain.dll
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/bin/Debug/net8.0/ExamProgram.Domain.pdb
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.csproj.AssemblyReference.cache
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.AssemblyInfoInputs.cache
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.AssemblyInfo.cs
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.csproj.CoreCompileInputs.cache
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.sourcelink.json
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.dll
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/refint/ExamProgram.Domain.dll
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ExamProgram.Domain.pdb
+/Users/asmarrahim/Desktop/ibbbo/ExamProgram/ExamProgram.Domain/obj/Debug/net8.0/ref/ExamProgram.Domain.dll

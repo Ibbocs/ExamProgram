@@ -2,6 +2,7 @@ using System.Net;
 using ExamProgram.Application.Implementations.Patterns.CQRS.Requests.Commands.Lessons;
 using ExamProgram.Application.Implementations.Patterns.CQRS.Responses;
 using ExamProgram.Application.Utilities.BaseLogics.Rules;
+using ExamProgram.Application.Utilities.Rules;
 using ExamProgram.Domain.Models.Bases;
 using ExamProgram.Repository.Abstractions;
 using MediatR;
@@ -45,7 +46,7 @@ public class DeleteLessonHandler(
 
             return new Response<BaseResponse>()
             {
-                StatusCode = (int)HttpStatusCode.Created,
+                StatusCode = (int)HttpStatusCode.OK,
                 Data = new BaseResponse()
                 {
                     IsSuccess = true,
